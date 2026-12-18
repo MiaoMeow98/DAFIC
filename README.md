@@ -124,7 +124,7 @@ bash tiered_runner.sh
 
 ## Acknowledgements
 
-This codebase builds upon [LibFewShot](https://github.com/rl-vig/libfewshot), an excellent open-source library that provides unified implementations of numerous classical few-shot learning methods. We also sincerely thank [CPEA](https://github.com/FushengHao/CPEA), [FewTrue](https://github.com/mrkshllr/FewTURE), [DN4](https://github.com/WenbinLee/DN4),and [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) for open-source code and resources.
+This codebase builds upon [LibFewShot](https://github.com/rl-vig/libfewshot), an excellent open-source library that provides unified implementations of numerous classical few-shot learning methods. We also sincerely thank [CPEA](https://github.com/FushengHao/CPEA), [FewTrue](https://github.com/mrkshllr/FewTURE), [DN4](https://github.com/WenbinLee/DN4), [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) and the broader few-shot action recognition community for open-source code and resources.
 
 ## License
 
