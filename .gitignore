@@ -1,0 +1,91 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+dafic_env/
+ENV/
+
+# PyTorch / model artifacts (release weights via Hugging Face, not git)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# Depth maps & large array caches
+*.npy
+*.npz
+*.npz.gz
+*.npz.bz2
+
+# Local dataset roots (keep loader/split code under Opt__*/datasets/)
+/data/
+/datasets/
+**/ImageNet/
+**/miniImageNet/
+**/tieredImageNet/
+**/CIFAR-FS/
+**/FC100/
+**/CUB*/
+**/stanford*cars*/
+
+# Training / eval outputs (keep empty results/ in the tree)
+/results/*
+!/results/.gitkeep
+outputs/
+output/
+checkpoints/
+ckpt/
+runs/
+wandb/
+lightning_logs/
+tb_logs/
+tensorboard/
+logs/
+*.log
+events.out.tfevents.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Misc local / cluster junk
+*.tmp
+*.temp
+*.bak
+*.orig
+nohup.out
+slurm-*.out

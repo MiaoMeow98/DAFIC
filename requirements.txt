@@ -1,0 +1,34 @@
+# DAFIC environment
+# Python: 3.10.4
+# PyTorch build: torch==2.0.0+cu117 (CUDA 11.7)
+
+# pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 \
+#   --index-url https://download.pytorch.org/whl/cu117
+# pip install -r requirements.txt
+
+# --- Core (training / evaluation) ---
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.2
+Pillow==10.2.0
+PyYAML==6.0.1
+tqdm==4.65.2
+einops==0.7.0
+timm==0.4.12
+scikit-learn==1.4.1.post1
+tensorboard==2.16.2
+tensorboardX==2.6.2.2
+opencv-python==4.9.0.80
+matplotlib==3.8.3
+
+# --- Optional: utilities often present in the same env ---
+h5py==3.11.0
+prettytable==3.10.0
+tabulate==0.9.0
+easydict==1.13
+yacs==0.1.8
+seaborn==0.13.2
+imageio==2.37.0
+huggingface-hub==0.30.2
+transformers==4.51.3
+accelerate==1.6.0

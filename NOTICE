@@ -1,0 +1,37 @@
+DAFIC includes or adapts code from the third-party projects listed below.
+Each component remains under its original license; the MIT License in
+LICENSE covers only the original DAFIC code.
+
+LibFewShot
+  https://github.com/RL-VIG/LibFewShot
+  Copyright (c) 2021 VIG@R&L
+  License: MIT (licenses/MIT-LibFewShot.txt)
+  Used in: core/ and config/ (training framework, data loading and the
+  few-shot baselines it bundles). Several bundled baselines are themselves
+  adapted from other projects; see the header of each file.
+
+FewTURE
+  https://github.com/mrkshllr/FewTURE
+  Copyright (c) 2022 Markus Hiller and Rongkai Ma
+  License: Apache-2.0 (licenses/Apache-2.0.txt)
+  Used in: Opt__FewTrue_RGBDpretrain/ and
+           core/model/backbone/vit_class_aware.py
+  FewTURE builds on iBOT (Apache-2.0), DINO (Apache-2.0) and timm
+  (Apache-2.0). Modifications by the DAFIC authors are marked in the
+  file headers.
+
+CPEA
+  https://github.com/FushengHao/CPEA
+  No license is published by the authors. The Mlp class and the
+  class/patch token adaptation at the start of DAFICLayer.forward() in
+  core/model/metric/DAFIC.py follow CPEA and are not relicensed under the
+  DAFIC MIT License.
+
+Depth Anything V2
+  https://github.com/DepthAnything/Depth-Anything-V2
+  License: Apache-2.0 (code)
+  Opt__Depth_map_extraction/ calls Depth Anything V2 as an external
+  dependency; its code is not included here. The Depth-Anything-V2-Small
+  checkpoint is Apache-2.0, while the Base/Large/Giant checkpoints are
+  CC-BY-NC-4.0. The released depth maps were produced with the Large
+  checkpoint and are subject to those terms.
