@@ -28,7 +28,7 @@ DAFIC/
 └── Opt__FewTrue_RGBDpretrain/      # (Optional) RGB-D MIM pretrain
 ```
 
----
+
 
 ## 1. Environment
 
@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 Point the `source .../bin/activate` lines in the `.sh` scripts to your env.
 
----
+
 
 ## 2. Data & Checkpoints Download
 
@@ -79,7 +79,7 @@ Use [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) with
 2. Edit / run `Tiered_depthmaps_extraction.sh` as a template (activate env, set `--save_path`, `--setname`, `--weights_path`).
 3. Point `depth_npy_path` to the saved `.npy` folder.
 
----
+
 
 ## 4. (Optional) RGB-D MIM Pretraining based on [FewTrue](https://github.com/mrkshllr/FewTURE)
 
@@ -93,7 +93,7 @@ Use `FewTrue_RGBDpretrain_script.sh` to start the pretraining (multi-GPU `torchr
 
 **(You can skip this step and directly use our released RGB-D pretraining checkpoints!)**
 
----
+
 
 ## 5. Run DAFIC
 Notes:  Before running DAFIC, please ensure that the pretrained RGB-D checkpoints, datasets, and their corresponding depth maps have been properly prepared and placed in the correct directories.
