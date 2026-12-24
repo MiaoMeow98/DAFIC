@@ -81,9 +81,9 @@ Use [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) with
 
 
 
-## 4. (Optional) RGB-D MIM Pretraining based on [FewTrue](https://github.com/mrkshllr/FewTURE)
+## 4. (Optional) RGB-D MIM Pretraining inspired by [FewTrue](https://github.com/mrkshllr/FewTURE)
 
-We provide a FewTrue-based RGB-D MIM pretraining codebase in `Opt__FewTrue_RGBDpretrain/`.  
+We provide a RGB-D MIM pretraining codebase in `Opt__FewTrue_RGBDpretrain/`.  
 Use `FewTrue_RGBDpretrain_script.sh` to start the pretraining (multi-GPU `torchrun` example). Edit:
 
 - virtual env path
