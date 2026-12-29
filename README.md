@@ -11,7 +11,7 @@ Zhiqi Miao <sup>1</sup> · Estefanía Talavera <sup>2</sup> · Weichuan Zhang <s
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-blue)](https://arxiv.org/pdf/2610.28856)
 </div>
 
-Official code for DAFIC: Depth-guided Geometric Adaptation for Few-shot Image Classification, accepted at [WACV 2027](https://wacv.thecvf.com) (Main Conference Track). DAFIC uses monocular depth maps as geometric guidance for representation learning, few-shot adaptation, and patch-level few-shot matching. 
+Official code for DAFIC: Depth-guided Geometric Adaptation for Few-shot Image Classification, accepted at [WACV 2027](https://wacv.thecvf.com/virtual/2027/poster/2153). DAFIC uses monocular depth maps as geometric guidance for representation learning, few-shot adaptation, and patch-level few-shot matching. 
 
 ## Repository Layout
 
